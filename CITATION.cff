@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the ReDLat Cognitive Clock software."
+title: "ReDLat Cognitive Clock"
+type: software
+authors:
+  - name: "ReDLat Cognitive Clock contributors"
+repository-code: "https://github.com/jspm12345/cognitive-clock"
+version: "0.1.0"
+keywords:
+  - cognitive aging
+  - ReDLat
+  - cognitive age gap
+  - internal validation

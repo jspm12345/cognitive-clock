@@ -1,0 +1,1094 @@
+[
+  {
+    "variable": "mmse_deficit",
+    "dx": "CN",
+    "block": "clinical",
+    "family": "clinical2"
+  },
+  {
+    "variable": "mmse_deficit",
+    "dx": "AD",
+    "block": "clinical",
+    "family": "clinical2"
+  },
+  {
+    "variable": "mmse_deficit",
+    "dx": "FTD",
+    "block": "clinical",
+    "family": "clinical2"
+  },
+  {
+    "variable": "cdr_sb6",
+    "dx": "AD",
+    "block": "clinical",
+    "family": "clinical2"
+  },
+  {
+    "variable": "cdr_sb6",
+    "dx": "FTD",
+    "block": "clinical",
+    "family": "clinical2"
+  },
+  {
+    "variable": "t_adlq_adv_score5",
+    "dx": "CN",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "t_adlq_adv_score5",
+    "dx": "AD",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "t_adlq_adv_score5",
+    "dx": "FTD",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "t_adlq_ins_score5",
+    "dx": "CN",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "t_adlq_ins_score5",
+    "dx": "AD",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "t_adlq_ins_score5",
+    "dx": "FTD",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "t_adlq_bas_score5",
+    "dx": "CN",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "t_adlq_bas_score5",
+    "dx": "AD",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "t_adlq_bas_score5",
+    "dx": "FTD",
+    "block": "functional",
+    "family": "adlq3"
+  },
+  {
+    "variable": "gad_total",
+    "dx": "CN",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "gad_total",
+    "dx": "AD",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "gad_total",
+    "dx": "FTD",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "gds15",
+    "dx": "CN",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "gds15",
+    "dx": "AD",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "gds15",
+    "dx": "FTD",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "npi_total",
+    "dx": "CN",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "npi_total",
+    "dx": "AD",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "npi_total",
+    "dx": "FTD",
+    "block": "mental",
+    "family": "mental3"
+  },
+  {
+    "variable": "inhib",
+    "dx": "CN",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "inhib",
+    "dx": "AD",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "inhib",
+    "dx": "FTD",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "mood",
+    "dx": "CN",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "mood",
+    "dx": "AD",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "mood",
+    "dx": "FTD",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "psic",
+    "dx": "CN",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "psic",
+    "dx": "AD",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "psic",
+    "dx": "FTD",
+    "block": "npi_factors",
+    "family": "npi3"
+  },
+  {
+    "variable": "log_p-tau217",
+    "dx": "CN",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_p-tau217",
+    "dx": "AD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_p-tau217",
+    "dx": "FTD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_p-tau181",
+    "dx": "CN",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_p-tau181",
+    "dx": "AD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_p-tau181",
+    "dx": "FTD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_NfL",
+    "dx": "CN",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_NfL",
+    "dx": "AD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_NfL",
+    "dx": "FTD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_GFAP",
+    "dx": "CN",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_GFAP",
+    "dx": "AD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "log_GFAP",
+    "dx": "FTD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "AB40",
+    "dx": "CN",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "AB40",
+    "dx": "AD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "AB40",
+    "dx": "FTD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "AB42",
+    "dx": "CN",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "AB42",
+    "dx": "AD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "AB42",
+    "dx": "FTD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "ratio AB42/40",
+    "dx": "CN",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "ratio AB42/40",
+    "dx": "AD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "ratio AB42/40",
+    "dx": "FTD",
+    "block": "plasma",
+    "family": "plasma7"
+  },
+  {
+    "variable": "Hannum",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "Hannum",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "Hannum",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "Horvath",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "Horvath",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "Horvath",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "PCHorvath1",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "PCHorvath1",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "PCHorvath1",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "PCHorvath2",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "PCHorvath2",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "PCHorvath2",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "1a gen"
+  },
+  {
+    "variable": "DNAmFitAge",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "DNAmFitAge",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "DNAmFitAge",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "DunedinPACE",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "DunedinPACE",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "DunedinPACE",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "IntrinClock",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "IntrinClock",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "IntrinClock",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "IntrinsicCapacity",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "IntrinsicCapacity",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "IntrinsicCapacity",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "OMICmAge",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "OMICmAge",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "OMICmAge",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "PCGrimAge",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "PCGrimAge",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "PCGrimAge",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "PCPhenoAge",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "PCPhenoAge",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "PCPhenoAge",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "Retroclock",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "Retroclock",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "Retroclock",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "Retroclockv2",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "Retroclockv2",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "Retroclockv2",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "2a gen"
+  },
+  {
+    "variable": "Blood",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Blood",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Blood",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Brain",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Brain",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Brain",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Heart",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Heart",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Heart",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Hormone",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Hormone",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Hormone",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Immune",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Immune",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Immune",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Inflammation",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Inflammation",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Inflammation",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Kidney",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Kidney",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Kidney",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Liver",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Liver",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Liver",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Metabolic",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Metabolic",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "Metabolic",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "órgano"
+  },
+  {
+    "variable": "SystemsAge",
+    "dx": "CN",
+    "block": "epigenetic",
+    "family": "sistema"
+  },
+  {
+    "variable": "SystemsAge",
+    "dx": "AD",
+    "block": "epigenetic",
+    "family": "sistema"
+  },
+  {
+    "variable": "SystemsAge",
+    "dx": "FTD",
+    "block": "epigenetic",
+    "family": "sistema"
+  },
+  {
+    "variable": "BBAG",
+    "dx": "CN",
+    "block": "BBAG",
+    "family": "BBAG3"
+  },
+  {
+    "variable": "BBAG",
+    "dx": "AD",
+    "block": "BBAG",
+    "family": "BBAG3"
+  },
+  {
+    "variable": "BBAG",
+    "dx": "FTD",
+    "block": "BBAG",
+    "family": "BBAG3"
+  },
+  {
+    "variable": "BAG_structural",
+    "dx": "ALL",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_funct",
+    "dx": "ALL",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_comb",
+    "dx": "ALL",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_structural",
+    "dx": "CN",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_funct",
+    "dx": "CN",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_comb",
+    "dx": "CN",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_structural",
+    "dx": "DEM",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_funct",
+    "dx": "DEM",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_comb",
+    "dx": "DEM",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_structural",
+    "dx": "AD",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_funct",
+    "dx": "AD",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_comb",
+    "dx": "AD",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_structural",
+    "dx": "FTD",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_funct",
+    "dx": "FTD",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "BAG_comb",
+    "dx": "FTD",
+    "block": "BAG",
+    "family": "BAG15"
+  },
+  {
+    "variable": "edu_propia_anios",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "edu_propia_anios",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "edu_propia_anios",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "edu_padres_anios",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "edu_padres_anios",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "edu_padres_anios",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "libros_infancia",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "libros_infancia",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "libros_infancia",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_infancia",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_infancia",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_infancia",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_adultez",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_adultez",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_adultez",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_actual",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_actual",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "escalera_actual",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_infancia",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_infancia",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_infancia",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_adultez",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_adultez",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_adultez",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_actual",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_actual",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "bienes_actual",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "hacinamiento_infancia",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "hacinamiento_infancia",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "hacinamiento_infancia",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "edad_primer_trabajo",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "edad_primer_trabajo",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "edad_primer_trabajo",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "colchon_financiero",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "colchon_financiero",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "colchon_financiero",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "adversidad_maltrato",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "adversidad_maltrato",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "adversidad_maltrato",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "vive_solo",
+    "dx": "CN",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "vive_solo",
+    "dx": "AD",
+    "block": "social",
+    "family": "social14"
+  },
+  {
+    "variable": "vive_solo",
+    "dx": "FTD",
+    "block": "social",
+    "family": "social14"
+  }
+]

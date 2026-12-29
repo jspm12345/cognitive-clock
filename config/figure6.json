@@ -1,0 +1,198 @@
+[
+  {
+    "order": 1,
+    "family": "First generation",
+    "color": "#926721",
+    "key": "Hannum",
+    "label": "Hannum"
+  },
+  {
+    "order": 2,
+    "family": "First generation",
+    "color": "#926721",
+    "key": "Horvath",
+    "label": "Horvath"
+  },
+  {
+    "order": 3,
+    "family": "First generation",
+    "color": "#926721",
+    "key": "PCHorvath1",
+    "label": "PC Horvath 1"
+  },
+  {
+    "order": 4,
+    "family": "First generation",
+    "color": "#926721",
+    "key": "PCHorvath2",
+    "label": "PC Horvath 2"
+  },
+  {
+    "order": 5,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "DNAmFitAge",
+    "label": "FitAge"
+  },
+  {
+    "order": 6,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "DunedinPACE",
+    "label": "PACE"
+  },
+  {
+    "order": 7,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "IntrinClock",
+    "label": "IntrinClock"
+  },
+  {
+    "order": 8,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "IntrinsicCapacity",
+    "label": "Capacity†"
+  },
+  {
+    "order": 9,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "OMICmAge",
+    "label": "OMICmAge"
+  },
+  {
+    "order": 10,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "PCGrimAge",
+    "label": "PC Grim"
+  },
+  {
+    "order": 11,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "PCPhenoAge",
+    "label": "PC Pheno"
+  },
+  {
+    "order": 12,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "Retroclock",
+    "label": "Retro1"
+  },
+  {
+    "order": 13,
+    "family": "Second generation",
+    "color": "#45365D",
+    "key": "Retroclockv2",
+    "label": "Retro2"
+  },
+  {
+    "order": 14,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Blood",
+    "label": "Blood"
+  },
+  {
+    "order": 15,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Brain",
+    "label": "Brain"
+  },
+  {
+    "order": 16,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Heart",
+    "label": "Heart"
+  },
+  {
+    "order": 17,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Hormone",
+    "label": "Hormone"
+  },
+  {
+    "order": 18,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Immune",
+    "label": "Immune"
+  },
+  {
+    "order": 19,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Inflammation",
+    "label": "Inflam."
+  },
+  {
+    "order": 20,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Kidney",
+    "label": "Kidney"
+  },
+  {
+    "order": 21,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Liver",
+    "label": "Liver"
+  },
+  {
+    "order": 22,
+    "family": "Organ clocks",
+    "color": "#665B4B",
+    "key": "Metabolic",
+    "label": "Metabolic"
+  },
+  {
+    "order": 23,
+    "family": "Systems",
+    "color": "#657031",
+    "key": "SystemsAge",
+    "label": "SystemsAge"
+  },
+  {
+    "order": 24,
+    "family": "Biobehavioral",
+    "color": "#7654A3",
+    "key": "BBAG",
+    "label": "BBAG‡"
+  },
+  {
+    "order": 25,
+    "family": "Brain-age",
+    "color": "#A94465",
+    "key": "BAG_structural",
+    "label": "Structural BAG"
+  },
+  {
+    "order": 26,
+    "family": "Brain-age",
+    "color": "#A94465",
+    "key": "BAG_funct",
+    "label": "Functional BAG"
+  },
+  {
+    "order": 27,
+    "family": "Plasma proteins",
+    "color": "#3F6470",
+    "key": "p-tau217",
+    "label": "p-tau217"
+  },
+  {
+    "order": 28,
+    "family": "Plasma proteins",
+    "color": "#3F6470",
+    "key": "Aβ42/40",
+    "label": "Aβ42/40†"
+  }
+]

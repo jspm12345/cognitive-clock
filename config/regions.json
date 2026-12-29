@@ -1,0 +1,89 @@
+{
+  "groups": {
+    "Frontal": [
+      "AOrG",
+      "LOrG",
+      "MOrG",
+      "POrG",
+      "GRe",
+      "SCA",
+      "MFC",
+      "FRP",
+      "SFG",
+      "MSFG",
+      "MFG",
+      "OpIFG",
+      "OrIFG",
+      "TrIFG",
+      "FO",
+      "CO",
+      "PrG",
+      "MPrG",
+      "SMC"
+    ],
+    "Cingulate": [
+      "ACgG",
+      "MCgG",
+      "PCgG"
+    ],
+    "Insula": [
+      "AIns",
+      "PIns"
+    ],
+    "Temporal": [
+      "TMP",
+      "STG",
+      "MTG",
+      "ITG",
+      "TTG",
+      "PP",
+      "PT",
+      "FuG",
+      "Hippocampus",
+      "Amygdala",
+      "Ent",
+      "PHG"
+    ],
+    "Parietal": [
+      "PoG",
+      "MPoG",
+      "PO",
+      "SMG",
+      "AnG",
+      "PCu",
+      "SPL"
+    ],
+    "Occipital": [
+      "Calc",
+      "Cun",
+      "LiG",
+      "OCP",
+      "IOG",
+      "MOG",
+      "SOG",
+      "OFuG"
+    ],
+    "Subcortical": [
+      "Caudate",
+      "Putamen",
+      "Pallidum",
+      "Accumbens",
+      "Thalamus",
+      "Basal"
+    ],
+    "Cerebellum": [
+      "Cerebellum",
+      "Cerebellar"
+    ]
+  },
+  "exclude": [
+    "White_Matter",
+    "Ventricle",
+    "Inf_Lat_Vent",
+    "CSF",
+    "vessel",
+    "Optic_Chiasm",
+    "Ventral_DC",
+    "Brain_Stem"
+  ]
+}

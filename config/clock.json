@@ -1,0 +1,829 @@
+{
+  "name": "B01",
+  "seed": 42,
+  "folds": 5,
+  "min_tasks": 9,
+  "predictors": [
+    "bha_favdelay_totalsme",
+    "bha_favorites_alltrials_totaldk",
+    "bha_favrec_totaltruepositive",
+    "bha_lo_totaltasktrialstimedout",
+    "exa_flanker_correct_medianrt",
+    "cog_craft_verb_delayed",
+    "cog_category_animals",
+    "cog_tmt_a",
+    "cog_tmt_a_err",
+    "cog_tmt_b_corr",
+    "cog_mint_total",
+    "cog_verbal_reps_total",
+    "cog_verbal_rv_total",
+    "stmb_task2",
+    "bha_favdelay_totalcorrect",
+    "cog_category_vegetables",
+    "minisea_total"
+  ],
+  "domains": {
+    "Memory": [
+      "bha_favdelay_totalsme",
+      "bha_favorites_alltrials_totaldk",
+      "bha_favrec_totaltruepositive",
+      "cog_craft_verb_delayed",
+      "bha_favdelay_totalcorrect"
+    ],
+    "Executive function": [
+      "exa_flanker_correct_medianrt",
+      "cog_tmt_b_corr",
+      "cog_verbal_reps_total",
+      "cog_verbal_rv_total"
+    ],
+    "Attention and processing speed": [
+      "cog_tmt_a",
+      "cog_tmt_a_err"
+    ],
+    "Language": [
+      "cog_category_animals",
+      "cog_mint_total",
+      "cog_category_vegetables"
+    ],
+    "Visuospatial function": [
+      "bha_lo_totaltasktrialstimedout"
+    ],
+    "Visual short-term memory": [
+      "stmb_task2"
+    ],
+    "Social cognition": [
+      "minisea_total"
+    ]
+  },
+  "excluded_from_eligibility": [
+    "mini_sea"
+  ],
+  "monotone": [
+    0,
+    0,
+    -1,
+    1,
+    0,
+    -1,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1,
+    0
+  ],
+  "weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.1
+  ],
+  "xgboost": {
+    "n_estimators": 400,
+    "learning_rate": 0.05,
+    "max_depth": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 5,
+    "reg_lambda": 2.0,
+    "random_state": 42,
+    "n_jobs": 8
+  },
+  "imputation": {
+    "max_iter": 5,
+    "n_estimators": 100,
+    "min_samples_leaf": 5,
+    "max_features": 0.5
+  },
+  "measures": {
+    "bha_favlearn_r1_totalcorrect": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        8
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "bha_favlearn_r2_totalcorrect": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        8
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "bha_favdelay_totalcorrect": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        8
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "bha_favdelay_totalsme": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        8
+      ],
+      "worst": 8,
+      "higher_is_worse": true
+    },
+    "bha_favdelay_totalintrusions": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        8
+      ],
+      "worst": 8,
+      "higher_is_worse": true
+    },
+    "bha_favdelay_totaldk": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        8
+      ],
+      "worst": 8,
+      "higher_is_worse": true
+    },
+    "bha_favorites_alltrials_totalcorrect": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        24
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "bha_favorites_alltrials_totalsme": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        24
+      ],
+      "worst": 24,
+      "higher_is_worse": true
+    },
+    "bha_favorites_alltrials_totalintrusions": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        24
+      ],
+      "worst": 24,
+      "higher_is_worse": true
+    },
+    "bha_favorites_alltrials_totaldk": {
+      "task": "favorites_recall",
+      "bounds": [
+        0,
+        24
+      ],
+      "worst": 24,
+      "higher_is_worse": true
+    },
+    "bha_favrec_totaltruepositive": {
+      "task": "favorites_recognition",
+      "bounds": [
+        0,
+        8
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "bha_favrec_totalfalsepositive": {
+      "task": "favorites_recognition",
+      "bounds": [
+        0,
+        16
+      ],
+      "worst": 16,
+      "higher_is_worse": true
+    },
+    "bha_favrec_dprime": {
+      "task": "favorites_recognition",
+      "bounds": [
+        -3.5,
+        3.4001
+      ],
+      "worst": null,
+      "higher_is_worse": false
+    },
+    "bha_favrec_bias": {
+      "task": "favorites_recognition",
+      "bounds": [
+        -1.7001,
+        1.7001
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_match_totalcorrect": {
+      "task": "match",
+      "bounds": [
+        0,
+        100
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "bha_match_totalincorrect": {
+      "task": "match",
+      "bounds": [
+        0,
+        160
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_ll_thresholdscore_310": {
+      "task": "line_length",
+      "bounds": [
+        1.0,
+        50.0
+      ],
+      "worst": 50.0,
+      "higher_is_worse": true
+    },
+    "bha_ll_mediantimepertrial": {
+      "task": "line_length",
+      "bounds": [
+        0.3,
+        60.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_ll_avgtimepertrial": {
+      "task": "line_length",
+      "bounds": [
+        0.3,
+        60.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_ll_totaltasktrialstimedout": {
+      "task": "line_length",
+      "bounds": [
+        0,
+        60
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_ll_highestconsecutivetimedout": {
+      "task": "line_length",
+      "bounds": [
+        0,
+        60
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_ll_catchtrialscore": {
+      "task": "line_length",
+      "bounds": [
+        0,
+        100
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "bha_lo_thresholdscore_310": {
+      "task": "line_orientation",
+      "bounds": [
+        1.0,
+        100.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_lo_mediantimepertrial": {
+      "task": "line_orientation",
+      "bounds": [
+        0.3,
+        60.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_lo_avgtimepertrial": {
+      "task": "line_orientation",
+      "bounds": [
+        0.3,
+        60.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_lo_totaltasktrialstimedout": {
+      "task": "line_orientation",
+      "bounds": [
+        0,
+        60
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_lo_highestconsecutivetimedout": {
+      "task": "line_orientation",
+      "bounds": [
+        0,
+        60
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "bha_lo_catchtrialscore": {
+      "task": "line_orientation",
+      "bounds": [
+        0,
+        100
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_dotcounting_totalscore": {
+      "task": "dot_counting",
+      "bounds": [
+        0,
+        27
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_flanker_totalscore": {
+      "task": "flanker",
+      "bounds": [
+        0,
+        10
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_flanker_correct_total": {
+      "task": "flanker",
+      "bounds": [
+        0,
+        32
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_flanker_correct_medianrt": {
+      "task": "flanker",
+      "bounds": [
+        0.2,
+        10.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "exa_flanker_correct_stdevrt": {
+      "task": "flanker",
+      "bounds": [
+        0.0,
+        5.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "exa_rapidnaming_totalcorrect": {
+      "task": "rapid_naming",
+      "bounds": [
+        0,
+        60
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_rapidnaming_totalinitialcorrect": {
+      "task": "rapid_naming",
+      "bounds": [
+        0,
+        60
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_rapidnaming_totalincorrect": {
+      "task": "rapid_naming",
+      "bounds": [
+        0,
+        60
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "exa_rapidnaming_avgreactiontime": {
+      "task": "rapid_naming",
+      "bounds": [
+        0.4,
+        5.0001
+      ],
+      "worst": 5.0,
+      "higher_is_worse": true
+    },
+    "exa_rapidnaming_medianreactiontime": {
+      "task": "rapid_naming",
+      "bounds": [
+        0.4,
+        5.0101
+      ],
+      "worst": 5.0,
+      "higher_is_worse": true
+    },
+    "exa_rapidnaming_stdevreactiontime": {
+      "task": "rapid_naming",
+      "bounds": [
+        0.0,
+        3.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "exa_runningdots_totalcorrect": {
+      "task": "running_dots",
+      "bounds": [
+        0,
+        42
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_runningdots_trialscore": {
+      "task": "running_dots",
+      "bounds": [
+        0,
+        42
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_setshifting_totalscore": {
+      "task": "set_shifting",
+      "bounds": [
+        0,
+        10
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_setshifting_colorcorrect_total": {
+      "task": "set_shifting",
+      "bounds": [
+        0,
+        16
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_setshifting_colorcorrect_medianrt": {
+      "task": "set_shifting",
+      "bounds": [
+        0.3,
+        10.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "exa_setshifting_shapecorrect_total": {
+      "task": "set_shifting",
+      "bounds": [
+        0,
+        16
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_setshifting_shapecorrect_medianrt": {
+      "task": "set_shifting",
+      "bounds": [
+        0.3,
+        10.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "exa_setshifting_shiftcorrect_total": {
+      "task": "set_shifting",
+      "bounds": [
+        0,
+        32
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "exa_setshifting_shiftcorrect_medianrt": {
+      "task": "set_shifting",
+      "bounds": [
+        0.3,
+        10.0
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "cog_craft_verb": {
+      "task": "craft_story",
+      "bounds": [
+        0,
+        44
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_craft_para": {
+      "task": "craft_story",
+      "bounds": [
+        0,
+        25
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_craft_verb_delayed": {
+      "task": "craft_story",
+      "bounds": [
+        0,
+        44
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_craft_para_delayed": {
+      "task": "craft_story",
+      "bounds": [
+        0,
+        25
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_benson": {
+      "task": "benson",
+      "bounds": [
+        0,
+        17
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_benson_delay": {
+      "task": "benson",
+      "bounds": [
+        0,
+        17
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_digits_forward_total": {
+      "task": "digit_span_forward",
+      "bounds": [
+        0,
+        14
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_digits_forward_span": {
+      "task": "digit_span_forward",
+      "bounds": [
+        0,
+        9
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_digits_backward_total": {
+      "task": "digit_span_backward",
+      "bounds": [
+        0,
+        14
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_digits_backward_span": {
+      "task": "digit_span_backward",
+      "bounds": [
+        0,
+        8
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_category_animals": {
+      "task": "animal_fluency",
+      "bounds": [
+        0,
+        77
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_category_vegetables": {
+      "task": "vegetable_fluency",
+      "bounds": [
+        0,
+        77
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_tmt_a": {
+      "task": "tmt_a",
+      "bounds": [
+        10,
+        150
+      ],
+      "worst": 150,
+      "higher_is_worse": true
+    },
+    "cog_tmt_a_err": {
+      "task": "tmt_a",
+      "bounds": [
+        0,
+        40
+      ],
+      "worst": 40,
+      "higher_is_worse": true
+    },
+    "cog_tmt_a_corr": {
+      "task": "tmt_a",
+      "bounds": [
+        0,
+        24
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_tmt_b": {
+      "task": "tmt_b",
+      "bounds": [
+        20,
+        300
+      ],
+      "worst": 300,
+      "higher_is_worse": true
+    },
+    "cog_tmt_b_err": {
+      "task": "tmt_b",
+      "bounds": [
+        0,
+        40
+      ],
+      "worst": 40,
+      "higher_is_worse": true
+    },
+    "cog_tmt_b_corr": {
+      "task": "tmt_b",
+      "bounds": [
+        0,
+        24
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_mint_total": {
+      "task": "mint",
+      "bounds": [
+        0,
+        32
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_mint_total_wosemantic": {
+      "task": "mint",
+      "bounds": [
+        0,
+        32
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_verbal_corr_total": {
+      "task": "phonemic_fluency",
+      "bounds": [
+        0,
+        120
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "cog_verbal_reps_total": {
+      "task": "phonemic_fluency",
+      "bounds": [
+        0,
+        100
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "cog_verbal_rv_total": {
+      "task": "phonemic_fluency",
+      "bounds": [
+        0,
+        100
+      ],
+      "worst": null,
+      "higher_is_worse": true
+    },
+    "stmb_task1": {
+      "task": "stmb",
+      "bounds": [
+        0,
+        10
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "stmb_task2": {
+      "task": "stmb",
+      "bounds": [
+        0,
+        16
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "stmb_task3": {
+      "task": "stmb",
+      "bounds": [
+        0,
+        16
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "minisea_fp_total": {
+      "task": "faux_pas",
+      "bounds": [
+        0,
+        40
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "minisea_em_total": {
+      "task": "fer",
+      "bounds": [
+        0,
+        35
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "minisea_total": {
+      "task": "mini_sea",
+      "bounds": [
+        0,
+        30.0001
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "minisea_control": {
+      "task": "faux_pas",
+      "bounds": [
+        0,
+        20
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    },
+    "minisea_fp": {
+      "task": "faux_pas",
+      "bounds": [
+        0,
+        30
+      ],
+      "worst": 0,
+      "higher_is_worse": false
+    }
+  }
+}

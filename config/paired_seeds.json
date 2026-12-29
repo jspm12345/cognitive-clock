@@ -1,0 +1,698 @@
+[
+  {
+    "comparator": "BBAG",
+    "contrast": "AD_vs_CN",
+    "seed": 20260919,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BBAG",
+    "contrast": "FTD_vs_CN",
+    "seed": 20260920,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BBAG",
+    "contrast": "DEM_vs_CN",
+    "seed": 20260922,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BBAG",
+    "contrast": "AD_vs_FTD",
+    "seed": 20260921,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BAG_structural",
+    "contrast": "AD_vs_CN",
+    "seed": 20261019,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BAG_structural",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261020,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BAG_structural",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261022,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BAG_structural",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261021,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BAG_funct",
+    "contrast": "AD_vs_CN",
+    "seed": 20261119,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BAG_funct",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261120,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BAG_funct",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261122,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "BAG_funct",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261121,
+    "family": "brain_biobehavioral"
+  },
+  {
+    "comparator": "Hannum",
+    "contrast": "AD_vs_CN",
+    "seed": 20261219,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Hannum",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261220,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Hannum",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261222,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Hannum",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261221,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Horvath",
+    "contrast": "AD_vs_CN",
+    "seed": 20261319,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Horvath",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261320,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Horvath",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261322,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Horvath",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261321,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCHorvath1",
+    "contrast": "AD_vs_CN",
+    "seed": 20261419,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCHorvath1",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261420,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCHorvath1",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261422,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCHorvath1",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261421,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCHorvath2",
+    "contrast": "AD_vs_CN",
+    "seed": 20261519,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCHorvath2",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261520,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCHorvath2",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261522,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCHorvath2",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261521,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "DNAmFitAge",
+    "contrast": "AD_vs_CN",
+    "seed": 20261619,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "DNAmFitAge",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261620,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "DNAmFitAge",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261622,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "DNAmFitAge",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261621,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "DunedinPACE",
+    "contrast": "AD_vs_CN",
+    "seed": 20261719,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "DunedinPACE",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261720,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "DunedinPACE",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261722,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "DunedinPACE",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261721,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "IntrinClock",
+    "contrast": "AD_vs_CN",
+    "seed": 20261819,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "IntrinClock",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261820,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "IntrinClock",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261822,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "IntrinClock",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261821,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "IntrinsicCapacity",
+    "contrast": "AD_vs_CN",
+    "seed": 20261919,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "IntrinsicCapacity",
+    "contrast": "FTD_vs_CN",
+    "seed": 20261920,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "IntrinsicCapacity",
+    "contrast": "DEM_vs_CN",
+    "seed": 20261922,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "IntrinsicCapacity",
+    "contrast": "AD_vs_FTD",
+    "seed": 20261921,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "OMICmAge",
+    "contrast": "AD_vs_CN",
+    "seed": 20262019,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "OMICmAge",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262020,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "OMICmAge",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262022,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "OMICmAge",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262021,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCGrimAge",
+    "contrast": "AD_vs_CN",
+    "seed": 20262119,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCGrimAge",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262120,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCGrimAge",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262122,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCGrimAge",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262121,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCPhenoAge",
+    "contrast": "AD_vs_CN",
+    "seed": 20262219,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCPhenoAge",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262220,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCPhenoAge",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262222,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "PCPhenoAge",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262221,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Retroclock",
+    "contrast": "AD_vs_CN",
+    "seed": 20262319,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Retroclock",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262320,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Retroclock",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262322,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Retroclock",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262321,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Retroclockv2",
+    "contrast": "AD_vs_CN",
+    "seed": 20262419,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Retroclockv2",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262420,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Retroclockv2",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262422,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Retroclockv2",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262421,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Blood",
+    "contrast": "AD_vs_CN",
+    "seed": 20262519,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Blood",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262520,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Blood",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262522,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Blood",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262521,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Brain",
+    "contrast": "AD_vs_CN",
+    "seed": 20262619,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Brain",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262620,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Brain",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262622,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Brain",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262621,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Heart",
+    "contrast": "AD_vs_CN",
+    "seed": 20262719,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Heart",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262720,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Heart",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262722,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Heart",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262721,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Hormone",
+    "contrast": "AD_vs_CN",
+    "seed": 20262819,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Hormone",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262820,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Hormone",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262822,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Hormone",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262821,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Immune",
+    "contrast": "AD_vs_CN",
+    "seed": 20262919,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Immune",
+    "contrast": "FTD_vs_CN",
+    "seed": 20262920,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Immune",
+    "contrast": "DEM_vs_CN",
+    "seed": 20262922,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Immune",
+    "contrast": "AD_vs_FTD",
+    "seed": 20262921,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Inflammation",
+    "contrast": "AD_vs_CN",
+    "seed": 20263019,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Inflammation",
+    "contrast": "FTD_vs_CN",
+    "seed": 20263020,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Inflammation",
+    "contrast": "DEM_vs_CN",
+    "seed": 20263022,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Inflammation",
+    "contrast": "AD_vs_FTD",
+    "seed": 20263021,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Kidney",
+    "contrast": "AD_vs_CN",
+    "seed": 20263119,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Kidney",
+    "contrast": "FTD_vs_CN",
+    "seed": 20263120,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Kidney",
+    "contrast": "DEM_vs_CN",
+    "seed": 20263122,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Kidney",
+    "contrast": "AD_vs_FTD",
+    "seed": 20263121,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Liver",
+    "contrast": "AD_vs_CN",
+    "seed": 20263219,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Liver",
+    "contrast": "FTD_vs_CN",
+    "seed": 20263220,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Liver",
+    "contrast": "DEM_vs_CN",
+    "seed": 20263222,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Liver",
+    "contrast": "AD_vs_FTD",
+    "seed": 20263221,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Metabolic",
+    "contrast": "AD_vs_CN",
+    "seed": 20263319,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Metabolic",
+    "contrast": "FTD_vs_CN",
+    "seed": 20263320,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Metabolic",
+    "contrast": "DEM_vs_CN",
+    "seed": 20263322,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "Metabolic",
+    "contrast": "AD_vs_FTD",
+    "seed": 20263321,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "SystemsAge",
+    "contrast": "AD_vs_CN",
+    "seed": 20263419,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "SystemsAge",
+    "contrast": "FTD_vs_CN",
+    "seed": 20263420,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "SystemsAge",
+    "contrast": "DEM_vs_CN",
+    "seed": 20263422,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "SystemsAge",
+    "contrast": "AD_vs_FTD",
+    "seed": 20263421,
+    "family": "epigenetic"
+  },
+  {
+    "comparator": "p-tau217",
+    "contrast": "AD_vs_CN",
+    "seed": 20260922,
+    "family": "plasma"
+  },
+  {
+    "comparator": "p-tau217",
+    "contrast": "FTD_vs_CN",
+    "seed": 20260923,
+    "family": "plasma"
+  },
+  {
+    "comparator": "p-tau217",
+    "contrast": "AD_vs_FTD",
+    "seed": 20260929,
+    "family": "plasma"
+  },
+  {
+    "comparator": "p-tau181",
+    "contrast": "AD_vs_CN",
+    "seed": 20260932,
+    "family": "plasma"
+  },
+  {
+    "comparator": "p-tau181",
+    "contrast": "FTD_vs_CN",
+    "seed": 20260933,
+    "family": "plasma"
+  },
+  {
+    "comparator": "p-tau181",
+    "contrast": "AD_vs_FTD",
+    "seed": 20260930,
+    "family": "plasma"
+  },
+  {
+    "comparator": "NfL",
+    "contrast": "AD_vs_CN",
+    "seed": 20260942,
+    "family": "plasma"
+  },
+  {
+    "comparator": "NfL",
+    "contrast": "FTD_vs_CN",
+    "seed": 20260943,
+    "family": "plasma"
+  },
+  {
+    "comparator": "NfL",
+    "contrast": "AD_vs_FTD",
+    "seed": 20260931,
+    "family": "plasma"
+  },
+  {
+    "comparator": "GFAP",
+    "contrast": "AD_vs_CN",
+    "seed": 20260952,
+    "family": "plasma"
+  },
+  {
+    "comparator": "GFAP",
+    "contrast": "FTD_vs_CN",
+    "seed": 20260953,
+    "family": "plasma"
+  },
+  {
+    "comparator": "GFAP",
+    "contrast": "AD_vs_FTD",
+    "seed": 20260932,
+    "family": "plasma"
+  }
+]

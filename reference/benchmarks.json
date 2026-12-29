@@ -1,0 +1,119 @@
+{
+  "core": {
+    "input": 4011,
+    "eligible": 3194,
+    "excluded": 14,
+    "analyzed": 3180,
+    "cn": 1719,
+    "ad": 1076,
+    "ftd": 385,
+    "fully_observed": 1358,
+    "imputed": 1745,
+    "worst": 486,
+    "cn_r2": 0.22619965344353965,
+    "cn_mae": 6.891859055674998,
+    "cn_age_slope": 0.2774109440002429,
+    "cn_screen_all": 11,
+    "cn_screen_stable": 14,
+    "domains": 7
+  },
+  "associations": {
+    "tests": 182,
+    "significant": 71,
+    "primary": 64,
+    "national_n": 3178,
+    "clusters": 6,
+    "national_tests": 9,
+    "national_significant": 6
+  },
+  "discrimination": {
+    "models": 120,
+    "paired": 116,
+    "AD_vs_CN": 0.8451876498507609,
+    "FTD_vs_CN": 0.8056322802581614,
+    "DEM_vs_CN": 0.8348012984966738,
+    "AD_vs_FTD": 0.5820551887590993
+  },
+  "comparison": {
+    "separate": 56,
+    "joint": 108,
+    "dark": 30,
+    "light": 7,
+    "other": 71,
+    "cognitive_pairs": 9,
+    "delta_mmse_ad": -0.06493287902923917
+  },
+  "diagnosis": {
+    "overlap_models": 14,
+    "high_ptau_aauc": 0.8558894079030426,
+    "eligible_controls": 202,
+    "common_age_controls": 178
+  },
+  "sensitivity": {
+    "robust": 22,
+    "country_dependent": 22,
+    "adjustment_sensitive": 20,
+    "fully_observed": 22,
+    "no_imputation": 25,
+    "no_worst": 55,
+    "imputed_inability": 58,
+    "exclude_low_mmse": 62,
+    "women": 46,
+    "men": 27,
+    "sex_tests": 64,
+    "sex_significant": 0,
+    "sex_national": 18,
+    "sex_aauc": 8,
+    "lowest_sex_q": 0.48374494227292775,
+    "country_tests": 64,
+    "country_significant": 1
+  },
+  "validation": {
+    "countries": 6,
+    "r2": 0.16603830565947553,
+    "mae": 7.086388557438521,
+    "random_splits": 15,
+    "heldout_incremental": 12,
+    "heldout_tests": 182,
+    "heldout_aauc_count": 9,
+    "heldout_delta_mmse_ftd": -0.04880497242244053
+  },
+  "permutations": {
+    "eligible": 1733,
+    "original_r2": 0.22985017245712325,
+    "reps": 1000,
+    "exceed": 0
+  },
+  "bbag": {
+    "versions": 5,
+    "models": 15,
+    "n": 2792
+  },
+  "imaging": {
+    "tested": 408036,
+    "ad_atrophy": 247661,
+    "ftd_atrophy": 92479,
+    "ad_n": 556,
+    "ftd_n": 203
+  },
+  "matched": {
+    "models": 128,
+    "reps": 500
+  },
+  "omissions": {
+    "countries": 6,
+    "reps": 500,
+    "primary": 64
+  },
+  "descriptives": {
+    "age": 4011,
+    "MMSE": 3898,
+    "GDS15": 3737,
+    "NPI_Q": 3785,
+    "BBAG": 3365,
+    "Horvath": 863,
+    "CAG": 3180,
+    "p-tau217": 854,
+    "T_ADLQ_advanced": 3853
+  }
+}
